@@ -284,9 +284,9 @@ export default function Dashboard() {
           </div>
         </div>
 
-        <div style={{ width: "100%", height: 460 }}>
+        <div style={{ width: "100%", height: 420 }}>
           <ResponsiveContainer>
-            <LineChart data={chart} margin={{ top: 20, right: 10, left: -20, bottom: 80 }}>
+            <LineChart data={chart} margin={{ top: 20, right: 10, left: -20, bottom: 50 }}>
               <CartesianGrid stroke="#E2E8F0" strokeDasharray="6 6" vertical={false} />
               <XAxis 
                 dataKey="timeStr" 
@@ -294,7 +294,8 @@ export default function Dashboard() {
                 tick={{ fontSize: 11, fontWeight: 700 }} 
                 tickLine={false} 
                 axisLine={false} 
-                dy={15} 
+                dy={10} 
+                height={55}
                 minTickGap={60}
                 interval="preserveStartEnd"
               />
